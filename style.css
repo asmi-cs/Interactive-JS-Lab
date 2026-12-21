@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f2f2f2;
+    color: #222;
+    line-height: 1.5;
+}
+header {
+    background: #f2f2f2;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+header h1 { margin: 0; }
+nav {
+    background:#f2f2f2;
+    padding: 12px;
+    text-align: center;
+}
+nav a {
+    color: #222;
+    text-decoration: none;
+    margin: 6px 9px;
+}
+nav a:hover { text-decoration: underline; }
+section {
+    background: #f2f2f2;
+    max-width: 850px;
+    margin: 18px auto;
+    padding: 18px;
+    border: 1px solid #ddd;
+}
+button {
+    padding: 7px 11px;
+    margin: 5px 3px;
+    cursor: pointer;
+}
+input { padding: 8px; margin: 5px; }
+.result {
+    background:#f2f2f2;
+    padding: 10px;
+    min-height: 20px;
+}
+.demo-area {
+    padding: 12px;
+    background: #eee;
+}
+.food-item {
+    border-bottom: 1px solid #ddd;
+    padding: 8px 0;
+}
+#cart p { border-bottom: 1px solid #ddd; padding: 5px; }
+footer {
+    background:;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
