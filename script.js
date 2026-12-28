@@ -226,11 +226,30 @@ function showCart() {
     let discount = calculateDiscount(total);
     let finalAmount = total + gst - discount;
 
-    document.getElementById("bill").textContent =
+    // Display bill details
+    document.getElementById("bill").innerHTML =
         "Total: ₹" + total.toFixed(2) +
         " | GST (5%): ₹" + gst.toFixed(2) +
         " | Discount (10%): ₹" + discount.toFixed(2) +
-        " | Final Bill: ₹" + finalAmount.toFixed(2);
+        " | Final Bill: <span id='animatedTotal'>₹0.00</span>";
+
+    // Animate final bill using CountUp.js
+    const counter = new countUp.CountUp(
+        "animatedTotal",
+       finalAmount,
+           {
+             startVal: 0,
+             decimalPlaces: 2,
+             prefix: "₹"
+            }
+    );
+
+    if (!counter.error) {
+        counter.start();
+    } else {
+        console.error(counter.error);
+    }
+    
 }
 
 function placeOrder() {
@@ -253,3 +272,31 @@ function placeOrder() {
 (function() {
     console.log(canteenName + " application started.");
 })();
+// 7. GSAP Animation
+
+gsap.from("header h1", {
+    duration: 1.5,
+    y: -50,
+    opacity: 0
+});
+
+gsap.from("nav a", {
+    duration: 1,
+    y: 20,
+    opacity: 0,
+    stagger: 0.2
+});
+
+gsap.from("button", {
+    duration: 1,
+    opacity: 0,
+    stagger: 0.05
+});
+
+
+// 8. AOS Animation
+
+AOS.init({
+    duration: 800,
+    once: true
+});

@@ -51,8 +51,26 @@ input { padding: 8px; margin: 5px; }
 }
 #cart p { border-bottom: 1px solid #ddd; padding: 5px; }
 footer {
-    background:;
+    background:f2f2f2;
     color: white;
     text-align: center;
     padding: 12px;
+}
+button {
+    transition: background 0.3s, transform 0.3s;
+}
+
+button:hover {
+    background: #315b45;
+    color: white;
+    transform: scale(1.05);
+}
+
+.food-item {
+    padding: 12px;
+    transition: background 0.3s;
+}
+
+.food-item:hover {
+    background: #f1f5f1;
 }
